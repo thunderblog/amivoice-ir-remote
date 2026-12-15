@@ -1,0 +1,16 @@
+# 秘密情報（API キー・Wi-Fi のパスワード）
+.env
+secrets.py
+
+# 録音した声
+*.wav
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# OS
+Thumbs.db
+.DS_Store
