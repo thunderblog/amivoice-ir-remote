@@ -1,5 +1,7 @@
 # amivoice-ir-remote
 
+日本語 | [English](README.en.md)
+
 「テレビつけて」と話すと、テレビがつく声リモコンです。
 PC で録音した声を [AmiVoice API](https://acp.amivoice.com/amivoice_api/) で文字にして、Wi-Fi で Raspberry Pi Pico 2 W へ送り、赤外線でテレビを操作します。
 
