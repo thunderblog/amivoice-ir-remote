@@ -1,5 +1,7 @@
 # amivoice-ir-remote
 
+日本語 | [English](README.en.md)
+
 「テレビつけて」と話すと、テレビがつく声リモコンです。
 PC で録音した声を [AmiVoice API](https://acp.amivoice.com/amivoice_api/) で文字にして、Wi-Fi で Raspberry Pi Pico 2 W へ送り、赤外線でテレビを操作します。
 
@@ -82,7 +84,7 @@ Enter を押してから3秒間話します。`q` で終わります。
 
 | 症状 | 確かめるところ |
 |---|---|
-| `code=o` `confidence is below the threshold` | 発話が入っていない。録音後の音量表示を見る。マイクは `--list-devices` で番号を見て `--device N` |
+| `code=o` `confidence is below the threshold` | 発話が入っていない。録音後の音量表示を見る。マイクは `amivoice_try.py --list-devices` で番号を見て `--device N` |
 | Pico に届かない | Thonny の `待ち受け中:` の IP と `.env` の `PICO_HOST` が同じか。PC と Pico が同じルーターにつながっているか |
 | Pico が応答しなくなる | 何も送らない接続（ブラウザの先読みなど）は2秒で切るようにしてあります。それでも止まるときは Pico を再起動 |
 
